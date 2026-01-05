@@ -1,0 +1,20 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Maven
+target/
+**/target/
+
+# Gradle
+.gradle/
+build/
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
+
+# Env files
+.env
